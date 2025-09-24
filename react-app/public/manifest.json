@@ -1,0 +1,10 @@
+{
+  "short_name": "Justin_Test",
+  "name": "Test app for Justin",
+  "icons": [
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
